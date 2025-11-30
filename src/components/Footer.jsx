@@ -1,54 +1,29 @@
-import React from "react";
+import '../App.css';
+import facebookIcon from '../assets/icons/facebook.png';
+import instagramIcon from '../assets/icons/instagram.png';
+import whatsappIcon from '../assets/icons/whatsapp.png';
 
-function Footer() {
+export default function Footer() {
   return (
-    <footer style={styles.footer}>
-      <p style={styles.text}>
-        شكراً للأستاذ{" "}
-        <span style={styles.name}>عقبة بن نافع</span>{" "}
-        على السماح بمشاركة هذه الملفات. للمزيد منها، تابعوا صفحته على{" "}
-        <a
-          href="https://www.facebook.com/okba.bac.2010"
-          target="_blank"
-          rel="noopener noreferrer"
-          style={styles.link}
-        >
-          الفيسبوك
+    <footer className="footer-card">
+      <p className="footer-slogan">Explorez le monde avec OpenWorld Travel !</p>
+
+      <p>Email : <a href="mailto:openworldtravel43@gmail.com">openworldtravel43@gmail.com</a></p>
+      <p>Téléphone : <a href="tel:+213554067251">0554 06 72 51</a></p>
+
+      <div className="footer-socials">
+        <a href="https://www.facebook.com/profile.php?id=100070401421731" target="_blank" rel="noopener noreferrer">
+          <img src={facebookIcon} alt="Facebook" />
         </a>
-        .
-      </p>
+        <a href="https://www.instagram.com/open982025" target="_blank" rel="noopener noreferrer">
+          <img src={instagramIcon} alt="Instagram" />
+        </a>
+        <a href="https://wa.me/213554067251" target="_blank" rel="noopener noreferrer">
+          <img src={whatsappIcon} alt="WhatsApp" />
+        </a>
+      </div>
+
+      <p className="footer-rights">© 2025 OpenWorld Travel. Tous droits réservés.</p>
     </footer>
   );
 }
-
-const styles = {
-  footer: {
-    position: "fixed",
-    bottom: 0,
-    left: 0,
-    width: "100%",
-    backgroundColor: "#181818",
-    color: "#e0e0e0",
-    textAlign: "center",
-    padding: "12px 8px",
-    fontFamily: "Cairo, sans-serif",
-    borderTop: "1px solid #333",
-    zIndex: 1000,
-  },
-  text: {
-    fontSize: "0.95rem",
-    lineHeight: "1.4",
-    margin: 0,
-  },
-  name: {
-    color: "#ff4b4b",
-    fontWeight: "bold",
-  },
-  link: {
-    color: "#1877f2",
-    textDecoration: "none",
-    fontWeight: "bold",
-  },
-};
-
-export default Footer;

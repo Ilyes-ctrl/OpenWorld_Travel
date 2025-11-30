@@ -1,7 +1,498 @@
-html, body, #root {
-  background-color: #121212;
-  margin: 0;
-  padding: 0;
-  height: 100%;
-  color: #e4e4e4;
+/* App.css */
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #182131;
+  color: #f8f8f0;
+}
+
+.navbar a {
+  margin-left: 20px;
+  color: #f8f8f0;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #cda95d;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #182131;
+  color: #f8f8f0;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #f8f8f0;
+}
+
+.hero h2 {
+  color: #182131;
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #182131;
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+}
+
+.hero button {
+  background-color: #cda95d;
+  color: #182131;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.hero button:hover {
+  background-color: #b8964d;
+}
+
+/* Cards, Services, Testimonials, etc. */
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* PageHeader */
+.page-header {
+  background-color: #f8f8f0;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.page-header h2 {
+  color: #182131;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.page-header p {
+  color: #182131;
+  font-size: 1.1rem;
+}
+
+
+
+/* Contact Form */
+.contact-form {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #182131; /* fond sombre */
+  border: 2px solid #cda95d; /* bordure dorée */
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centre verticalement */
+  align-items: center;     /* centre horizontalement */
+  text-align: center;      /* texte centré */
+}
+
+
+.contact-form-title {
+  font-size: 2rem;
+  color: #f8f8f0; /* texte clair */
+  margin-bottom: 20px;
+}
+
+.contact-input,
+.contact-textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 2px solid #cda95d; /* accent doré */
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #f8f8f0; /* texte clair à l'intérieur */
+  background-color: #182131; /* fond sombre */
+}
+
+.contact-input::placeholder,
+.contact-textarea::placeholder {
+  color: #cda95d; /* placeholder doré */
+}
+
+.contact-input:focus,
+.contact-textarea:focus {
+  outline: none;
+  border-color: #f8f8f0; /* doré clair au focus */
+}
+
+.contact-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #cda95d; /* bouton doré */
+  color: #182131; /* texte sombre sur le bouton */
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  transition: background 0.3s;
+  cursor: pointer;
+}
+
+.contact-button:hover {
+  background-color: #b8964d; /* doré un peu plus foncé au hover */
+}
+
+
+
+.about-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  color: #f8f8f0;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.about-main {
+  flex: 2;
+}
+
+.about-sidebar {
+  flex: 1;
+  background-color: #182131;
+  border: 2px solid #cda95d;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.about-content h3 {
+  color: #cda95d;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.about-content p, 
+.about-content ul li {
+  color: #f8f8f0;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.about-content ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+/* Carte générale pour toutes les sections */
+.about-card {
+  background-color: #182131; /* fond sombre */
+  border: 2px solid #cda95d; /* bordure dorée */
+  border-radius: 12px;
+  padding: 25px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Titres dans les cartes */
+.about-card h3 {
+  color: #cda95d;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+/* Texte et listes dans les cartes */
+.about-card p,
+.about-card ul li {
+  color: #f8f8f0;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.about-card ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.about-header-card {
+  background-color: #182131; /* fond sombre */
+  border: 2px solid #cda95d; /* bordure dorée */
+  border-radius: 12px;
+  padding: 25px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.about-header-card h1 {
+  color: #cda95d;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.about-header-card p {
+  color: #f8f8f0;
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+
+.footer-card {
+  background-color: #182131; /* fond sombre */
+  color: #f8f8f0; /* texte clair */
+  border-top: 2px solid #cda95d; /* bordure dorée */
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 50px;
+}
+
+.footer-card a {
+  color: #cda95d; /* accent doré pour liens */
+  text-decoration: none;
+}
+
+.footer-card a:hover {
+  color: #f8f8f0;
+}
+
+.footer-slogan {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.footer-socials {
+  margin: 15px 0;
+}
+
+.footer-socials a {
+  margin: 0 10px;
+  font-size: 1.5rem;
+}
+
+.footer-rights {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #cda95d;
+}
+
+.footer-socials img {
+  width: 20px;    /* taille réduite */
+  height: 20px;
+  margin: 0 8px;  /* espacement entre icônes */
+  vertical-align: middle;
+  transition: transform 0.2s; /* effet léger au hover */
+}
+
+.footer-socials a:hover img {
+  transform: scale(1.2); /* léger zoom au survol */
+  filter: brightness(0.9);
+}
+
+.navbar {
+  background-color: #182131;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 20px;           /* padding réduit */
+  border-bottom: 2px solid #cda95d;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  font-size: 1rem;             /* taille globale réduite */
+}
+
+.navbar-logo a {
+  color: #cda95d;
+  font-size: 1.4rem;           /* logo plus petit */
+  font-weight: bold;
+  line-height: 1;              /* supprime l’espace vertical inutile */
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 15px;                   /* réduit l’espacement horizontal */
+  align-items: center;
+}
+
+.navbar-links .nav-link {
+  color: #f8f8f0;
+  text-decoration: none;
+  font-weight: 500;
+  line-height: 1;              /* supprime l’espace vertical */
+  padding: 2px 4px;            /* mini padding pour cliquabilité */
+  transition: color 0.3s;
+}
+
+.navbar-links .nav-link:hover {
+  color: #cda95d;
+}
+
+.service-card {
+  max-width: 700px;  /* limite la largeur pour que la bordure dorée ne touche pas les bords */
+  margin: 0 auto;    /* centre horizontalement chaque carte */
+  background-color: #182131;
+  border: 2px solid #cda95d;
+  border-radius: 12px;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+  margin-bottom: 20px; /* espace vertical entre les cartes */
+}
+
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.service-card .service-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  color: #cda95d;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #f8f8f0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.destination-card {
+  background-color: #182131; /* fond sombre */
+  border: 2px solid #cda95d; /* bordure dorée */
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+  max-width: 700px; /* limiter largeur pour éviter bordure trop grande */
+  margin: 0 auto;   /* centrer horizontalement */
+  margin-bottom: 20px; /* espace vertical entre les cartes */
+}
+
+.destination-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.destination-card img.destination-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.destination-card h3 {
+  color: #cda95d;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.destination-card p {
+  color: #f8f8f0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* CountryBanner si tu l'utilises ailleurs */
+.country-banner {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.country-banner img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.country-banner .overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #f8f8f0;
+  text-align: center;
+  padding: 10px;
+}
+
+.country-banner h3 {
+  color: #cda95d;
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+.hero {
+  background-color: #182131;
+  color: #f8f8f0;
+  text-align: center;
+  padding: 100px 20px;
+  position: relative;
+}
+
+.hero-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.hero-logo {
+  width: 150px;
+  margin-bottom: 30px;
+
+  border: 3px solid #cda95d; /* bordure dorée */
+  border-radius: 12px;        /* coins arrondis */
+  padding: 10px;              /* espace entre le logo et la bordure */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* optionnel : un peu de relief */
+}
+
+
+.hero h2 {
+  color: #cda95d;
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: #f8f8f0; /* texte en blanc clair */
 }

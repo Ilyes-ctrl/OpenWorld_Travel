@@ -1,24 +1,30 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Home from "./pages/Home";
-import SubjectPage from "./pages/SubjectPage";
-import ChapterPage from "./pages/ChapterPage";
-import Footer from "./components/Footer"; // ✅ corrige aussi le chemin
-import "./App.css";
+import NavBar from "./components/NavBar";
+import Footer from "./components/Footer";
 
-function App() {
+import Home from "./pages/Home";
+import Destinations from "./pages/Destinations";
+import Services from "./pages/Services";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
+import FAQ from "./pages/FAQ";
+
+export default function App() {
   return (
     <Router>
-      {/* ✅ Les routes de ton site */}
+      <NavBar />
+
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/subject/:subjectId" element={<SubjectPage />} />
-        <Route path="/subject/:subjectId/:chapterIndex" element={<ChapterPage />} />
+        <Route path="/destinations" element={<Destinations />} />
+        <Route path="/services" element={<Services />} />
+        <Route path="/a-propos" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/faq" element={<FAQ />} />
       </Routes>
 
-      {/* ✅ Footer affiché sur toutes les pages */}
       <Footer />
     </Router>
   );
 }
 
-export default App;
